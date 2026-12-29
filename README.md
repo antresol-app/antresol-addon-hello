@@ -1,6 +1,7 @@
 # Hello: a sample Antresol addon
 
-Made from `addons/template`. It shows every part of addon contract 1
+Made from [the addon template](https://github.com/antresol-app/antresol-addon-template).
+It shows every part of addon contract 1
 (`docs/addons/contract.md` in the core):
 
 - a page, `/addons/hello/page`, that greets the profile by name through the
@@ -21,9 +22,10 @@ Made from `addons/template`. It shows every part of addon contract 1
   shows a notice while it loads, and the `play.progress` hook keeps the last
   position per profile (`GET /api/sample/progress`).
 
-`make local` builds `dist-local/hello`, which the core's e2e
-(`web/e2e/addons.full.spec.ts`) installs as `local:hello`. Build and test
-work as in the template's README. Unlike the template, this repository has no
+`make local` builds `dist-local/hello`, which a dev server installs as
+`local:hello`. Build and test work as in the template's README. Every push to
+`main` and every pull request runs the tests and the build
+(`.github/workflows/ci.yml`). Unlike the template, this repository has no
 release workflow: its releases are made from a checked `make build` output
 attached to the tag `v<version>` by the maintainers.
 
